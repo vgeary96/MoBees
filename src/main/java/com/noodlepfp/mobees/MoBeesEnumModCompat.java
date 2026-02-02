@@ -18,7 +18,7 @@ public enum MoBeesEnumModCompat {
     SILVER("ingots/silver", MoBeesModCompat.SILVER_INGOT),
     ALUMINUM("ingots/aluminum", MoBeesModCompat.ALUMINUM_INGOT),
     CERTUS("gems/certus_quartz", MoBeesModCompat.CERTUS_QUARTZ),
-    YELLORIUM("ingots/yellorium", MoBeesModCompat.YELLORIUM_INGOT),
+    URANIUM("ingots/uranium", MoBeesModCompat.URANIUM_INGOT),
     COBALT("ingots/cobalt", MoBeesModCompat.COBALT_INGOT);
 
     // the forge tag for the item
@@ -31,10 +31,13 @@ public enum MoBeesEnumModCompat {
     }
 
     public TagKey<Item> getModCompatTag() {
-        return TagKey.create(ForgeRegistries.ITEMS.getRegistryKey(), ResourceLocation.fromNamespaceAndPath("forge", modCompatTag));
+        return TagKey.create(ForgeRegistries.ITEMS.getRegistryKey(),
+                ResourceLocation.fromNamespaceAndPath("forge", modCompatTag));
     }
 
-    public Map<String, RegistryObject<Item>> getItemLibrary() { return itemLibrary; }
+    public Map<String, RegistryObject<Item>> getItemLibrary() {
+        return itemLibrary;
+    }
 
     public boolean isItemLoadedByAnyMod() {
         for (String modId : itemLibrary.keySet()) {

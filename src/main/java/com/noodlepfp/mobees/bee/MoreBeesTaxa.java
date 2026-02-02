@@ -20,7 +20,7 @@ public class MoreBeesTaxa {
     public static final String SPECIES_ALUMINUM = "Aluminum";
     public static final String SPECIES_OSMIUM = "Osmium";
     public static final String SPECIES_UNUSUAL = "Unusual";
-    public static final String SPECIES_YELLORIUM = "Yellorium";
+    public static final String SPECIES_URANIUM = "Uranium";
     public static final String SPECIES_CERTUS = "Certus";
     public static final String SPECIES_IRON = "Iron";
     public static final String SPECIES_GOLD = "Gold";
@@ -84,6 +84,7 @@ public class MoreBeesTaxa {
     public static final String SPECIES_BONY = "Bony";
     public static final String SPECIES_CREEPY = "Creepy";
     public static final String SPECIES_SLIMY = "Slimy";
+    public static final String SPECIES_OILY = "Oily";
     public static final String SPECIES_PHANTOM = "Phantom";
     public static final String SPECIES_WITHERED = "Withered";
 

@@ -44,11 +44,12 @@ public class MoreBeesSpecies {
     public static final ResourceLocation BONY = mobees("bee_bony");
     public static final ResourceLocation CREEPY = mobees("bee_creepy");
     public static final ResourceLocation SLIMY = mobees("bee_slimy");
+    public static final ResourceLocation OILY = mobees("bee_oily");
     public static final ResourceLocation PHANTOM = mobees("bee_phantom");
     public static final ResourceLocation WITHERED = mobees("bee_withered");
 
     // NUCLEAR LINE
-    public static final ResourceLocation YELLORIUM = mobees("bee_yellorium");
+    public static final ResourceLocation URANIUM = mobees("bee_uranium");
 
     // EXTRA NETHER LINE
     public static final ResourceLocation CRIMSON = mobees("bee_crimson");

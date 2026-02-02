@@ -24,7 +24,7 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     OSMIUM(new Color(0x9F9F9F), new Color(0x9BC2EF)),
     ALUMINUM(new Color(0x9F9F9F), new Color(0xC8FFF5)),
     CERTUS(new Color(0x9F9F9F), new Color(0xEAD8FC)),
-    YELLORIUM(new Color(0x9F9F9F), new Color(0xFFEA00)),
+    URANIUM(new Color(0x9F9F9F), new Color(0x404b2c)),
 
     // BACK TO REGULAR
     IRON(new Color(0x9F9F9F), new Color(0xD5D5D5)),
@@ -44,7 +44,9 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     SOULFUL(new Color(0xE394AE), new Color(0x92DEE5)),
     ARCANE(new Color(0x92DEE5), new Color(0xC494E1)),
     DECAYED(new Color(0xD2D2D2), new Color(0xAD8484)),
-    PAPER(new Color(0x8A7070), new Color(0x9373B0));
+    PAPER(new Color(0x8A7070), new Color(0x9373B0)),
+    OILY(new Color(0x191919), new Color(0x3D3D3D));
+
     public static final MoreBeesEnumHoneyComb[] VALUES = values();
 
     public final String name;

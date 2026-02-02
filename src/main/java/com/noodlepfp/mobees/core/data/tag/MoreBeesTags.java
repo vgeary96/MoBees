@@ -47,7 +47,7 @@ public class MoreBeesTags {
         public static final TagKey<Block> ROCK_FLOWERS_SILVER = blockTag("flowers/silver");
         public static final TagKey<Block> ROCK_FLOWERS_OSMIUM = blockTag("flowers/osmium");
         public static final TagKey<Block> ROCK_FLOWERS_COBALT = blockTag("flowers/cobalt");
-        public static final TagKey<Block> ROCK_FLOWERS_YELLORIUM = blockTag("flowers/yellorium");
+        public static final TagKey<Block> ROCK_FLOWERS_URANIUM = blockTag("flowers/uranium");
         public static final TagKey<Block> ROCK_FLOWERS_CERTUS_QUARTZ = blockTag("flowers/certus_quartz");
         public static final TagKey<Block> ROCK_FLOWERS_IRON = blockTag("flowers/iron");
         public static final TagKey<Block> ROCK_FLOWERS_GOLD = blockTag("flowers/gold");
@@ -68,7 +68,19 @@ public class MoreBeesTags {
         public static final TagKey<Block> F_ORE_ALUMINUM = forgeBlockTag("ores/aluminum");
         public static final TagKey<Block> F_ORE_SILVER = forgeBlockTag("ores/silver");
         public static final TagKey<Block> F_ORE_CERTUS_QUARTZ = forgeBlockTag("ores/certus_quartz");
-        public static final TagKey<Block> F_ORE_YELLORIUM = forgeBlockTag("ores/yellorium");
+        public static final TagKey<Block> F_ORE_URANIUM = forgeBlockTag("ores/uranium");
+
+        // Mod Compat Storage Blocks
+        public static final TagKey<Block> F_STORAGE_BLOCK_TIN = forgeBlockTag("storage_blocks/tin");
+        public static final TagKey<Block> F_STORAGE_BLOCK_NICKEL = forgeBlockTag("storage_blocks/nickel");
+        public static final TagKey<Block> F_STORAGE_BLOCK_LEAD = forgeBlockTag("storage_blocks/lead");
+        public static final TagKey<Block> F_STORAGE_BLOCK_ZINC = forgeBlockTag("storage_blocks/zinc");
+        public static final TagKey<Block> F_STORAGE_BLOCK_OSMIUM = forgeBlockTag("storage_blocks/osmium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_COBALT = forgeBlockTag("storage_blocks/cobalt");
+        public static final TagKey<Block> F_STORAGE_BLOCK_ALUMINUM = forgeBlockTag("storage_blocks/aluminum");
+        public static final TagKey<Block> F_STORAGE_BLOCK_SILVER = forgeBlockTag("storage_blocks/silver");
+        public static final TagKey<Block> F_STORAGE_BLOCK_CERTUS_QUARTZ = forgeBlockTag("storage_blocks/certus_quartz");
+        public static final TagKey<Block> F_STORAGE_BLOCK_URANIUM = forgeBlockTag("storage_blocks/uranium");
     }
 
     public static class Items {
