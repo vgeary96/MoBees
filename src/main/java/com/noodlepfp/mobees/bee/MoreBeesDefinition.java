@@ -966,8 +966,9 @@ public class MoreBeesDefinition {
                                         genome.set(BeeChromosomes.SPEED, ForestryAlleles.SPEED_SLOWEST);
                                 })
                                 .addMutations(mutations -> {
-                                        mutations.add(MoreBeesSpecies.MINERAL, MoreBeesSpecies.UNUSUAL, 5);
+                                        mutations.add(MoreBeesSpecies.LEAD, MoreBeesSpecies.EPHEMERAL, 6);
                                 })
+                                .setGlint(true)
                                 .setAuthority("noodlepfp");
 
                 // ALPINE LINE
@@ -1256,6 +1257,371 @@ public class MoreBeesDefinition {
                                         mutations.add(MoreBeesSpecies.DROWNED, MoreBeesSpecies.SHELLED, 4);
                                 })
                                 .setAuthority("noodlepfp");
+
+                // IG COMPAT BEES
+                if (MoBeesEnumModCompat.SILICON.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.SILICON, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_SILICON, true,
+                                                        TextColor.fromRgb(0xD8DBE2))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.SILICON), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.SILICON), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_SILICON);
+                                        })
+                                        .addMutations(mutations -> {
+                                                mutations.add(ForestryBeeSpecies.ARGIL, ForestryBeeSpecies.HERMITIC, 8);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.STEEL.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.STEEL, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_STEEL, true,
+                                                        TextColor.fromRgb(0x738595))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.STEEL), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.STEEL), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_STEEL);
+                                        })
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.COAL, MoreBeesSpecies.IRON, 8);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.MANGANESE.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.MANGANESE, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_MANGANESE, true,
+                                                        TextColor.fromRgb(0xAAA9AD))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MANGANESE), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MANGANESE), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_MANGANESE);
+                                        })
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.COPPER, MoreBeesSpecies.IRON, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.TUNGSTEN.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.TUNGSTEN, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_TUNGSTEN, true,
+                                                        TextColor.fromRgb(0x767980))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.TUNGSTEN), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.TUNGSTEN), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_TUNGSTEN);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.LEAD, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.VANADIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.VANADIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_VANADIUM, true,
+                                                        TextColor.fromRgb(0x8E1E1D))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.VANADIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.VANADIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_VANADIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.LEAD, MoreBeesSpecies.IRON, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.ZIRCONIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.ZIRCONIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_ZIRCONIUM, true,
+                                                        TextColor.fromRgb(0xEAEDED))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ZIRCONIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ZIRCONIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_ZIRCONIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.IRON, MoreBeesSpecies.ZINC, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.CHROMIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.CHROMIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_CHROMIUM, true,
+                                                        TextColor.fromRgb(0xD7B4F3))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.CHROMIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.CHROMIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_CHROMIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.IRON, MoreBeesSpecies.NICKEL, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.MOLYBDENUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.MOLYBDENUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_MOLYBDENUM, true,
+                                                        TextColor.fromRgb(0xA1A8B2))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MOLYBDENUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MOLYBDENUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_MOLYBDENUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.IRON, MoreBeesSpecies.OSMIUM, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.PLATINUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.PLATINUM, MoreBeesTaxa.GENUS_PRECIOUSMETALLIC,
+                                                        MoreBeesTaxa.SPECIES_PLATINUM, true,
+                                                        TextColor.fromRgb(0xE7E7F7))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.PLATINUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.PLATINUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_PLATINUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.SILVER, MoreBeesSpecies.OSMIUM, 4);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.TITANIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.TITANIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_TITANIUM, true,
+                                                        TextColor.fromRgb(0x878681))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.TITANIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.TITANIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_TITANIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.SILVER, MoreBeesSpecies.IRON, 2);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.MAGNESIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.MAGNESIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_MAGNESIUM, true,
+                                                        TextColor.fromRgb(0xC1C2C3))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MAGNESIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.MAGNESIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_MAGNESIUM);
+                                        })
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.SILICON, ForestryBeeSpecies.ABYSSAL, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.THORIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.THORIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_THORIUM, true,
+                                                        TextColor.fromRgb(0x45484B))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_THORIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.URANIUM, MoreBeesSpecies.FORLORN, 4);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.NEODYMIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.NEODYMIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_NEODYMIUM, true,
+                                                        TextColor.fromRgb(0xAB9CA3))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.NEODYMIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.NEODYMIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_NEODYMIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.IRON, MoreBeesSpecies.THORIUM, 2);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.STAINLESS_STEEL.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.STAINLESS_STEEL, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_STAINLESS_STEEL, true,
+                                                        TextColor.fromRgb(0xCCCED1))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.STAINLESS_STEEL), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.STAINLESS_STEEL), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_STAINLESS_STEEL);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.STEEL, MoreBeesSpecies.CHROMIUM, 2);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.HASTELLOY.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.HASTELLOY, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_HASTELLOY, true,
+                                                        TextColor.fromRgb(0xB6AFA9))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.HASTELLOY), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.HASTELLOY), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_HASTELLOY);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.MOLYBDENUM, MoreBeesSpecies.CHROMIUM, 2);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.UNOBTANIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.UNOBTANIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_UNOBTANIUM, true,
+                                                        TextColor.fromRgb(0x444D6A))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.UNOBTANIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.UNOBTANIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_UNOBTANIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.THORIUM, MoreBeesSpecies.ARCANE, 1);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
 
                 // PUPIL LINE
                 apiculture

@@ -92,6 +92,38 @@ public class MoreBeesPlugin implements IForestryPlugin {
                 new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_DIAMOND, true));
         apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_EMERALD,
                 new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_EMERALD, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_SILICON,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_SILICON, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STEEL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STEEL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_CHROMIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_CHROMIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MAGNESIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MAGNESIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MANGANESE,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MANGANESE, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MOLYBDENUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MOLYBDENUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_NEODYMIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_NEODYMIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_PLATINUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_PLATINUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STAINLESS_STEEL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STAINLESS_STEEL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_THORIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_THORIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TITANIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TITANIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TUNGSTEN,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TUNGSTEN, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_UNOBTANIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_UNOBTANIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_VANADIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_VANADIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ZIRCONIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ZIRCONIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_HASTELLOY,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_HASTELLOY, true));
         apiculture.registerFlowerType(MoreBeesFlowerType.READABLE,
                 new FlowerType(MoreBeesTags.Blocks.FLOWERS_READABLE, true));
 

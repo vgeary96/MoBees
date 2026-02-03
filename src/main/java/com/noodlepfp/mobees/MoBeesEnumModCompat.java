@@ -19,7 +19,24 @@ public enum MoBeesEnumModCompat {
     ALUMINUM("ingots/aluminum", MoBeesModCompat.ALUMINUM_INGOT),
     CERTUS("gems/certus_quartz", MoBeesModCompat.CERTUS_QUARTZ),
     URANIUM("ingots/uranium", MoBeesModCompat.URANIUM_INGOT),
-    COBALT("ingots/cobalt", MoBeesModCompat.COBALT_INGOT);
+    COBALT("ingots/cobalt", MoBeesModCompat.COBALT_INGOT),
+    STEEL("ingots/steel", MoBeesModCompat.STEEL_INGOT),
+    CHROMIUM("ingots/chromium", MoBeesModCompat.CHROMIUM_INGOT),
+    HASTELLOY("ingots/hastelloy", MoBeesModCompat.HASTELLOY_INGOT),
+    MAGNESIUM("ingots/magnesium", MoBeesModCompat.MAGNESIUM_INGOT),
+    MANGANESE("ingots/manganese", MoBeesModCompat.MANGANESE_INGOT),
+    MOLYBDENUM("ingots/molybdenum", MoBeesModCompat.MOLYBDENUM_INGOT),
+    NEODYMIUM("ingots/neodymium", MoBeesModCompat.NEODYMIUM_INGOT),
+    PLATINUM("ingots/platinum", MoBeesModCompat.PLATINUM_INGOT),
+    SILICON("ingots/silicon", MoBeesModCompat.SILICON_INGOT),
+    STAINLESS_STEEL("ingots/stainless_steel", MoBeesModCompat.STAINLESS_STEEL_INGOT),
+    THORIUM("ingots/thorium", MoBeesModCompat.THORIUM_INGOT),
+    TIN("ingots/tin", MoBeesModCompat.TIN_INGOT),
+    TITANIUM("ingots/titanium", MoBeesModCompat.TITANIUM_INGOT),
+    TUNGSTEN("ingots/tungsten", MoBeesModCompat.TUNGSTEN_INGOT),
+    UNOBTANIUM("ingots/unobtanium", MoBeesModCompat.UNOBTANIUM_INGOT),
+    VANADIUM("ingots/vanadium", MoBeesModCompat.VANADIUM_INGOT),
+    ZIRCONIUM("ingots/zirconium", MoBeesModCompat.ZIRCONIUM_INGOT);
 
     // the forge tag for the item
     private final String modCompatTag;

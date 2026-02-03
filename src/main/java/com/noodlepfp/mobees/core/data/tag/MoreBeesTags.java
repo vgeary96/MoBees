@@ -56,6 +56,22 @@ public class MoreBeesTags {
         public static final TagKey<Block> ROCK_FLOWERS_AMETHYST = blockTag("flowers/amethyst");
         public static final TagKey<Block> ROCK_FLOWERS_DIAMOND = blockTag("flowers/diamond");
         public static final TagKey<Block> ROCK_FLOWERS_EMERALD = blockTag("flowers/emerald");
+        public static final TagKey<Block> ROCK_FLOWERS_SILICON = blockTag("flowers/silicon");
+        public static final TagKey<Block> ROCK_FLOWERS_STEEL = blockTag("flowers/steel");
+        public static final TagKey<Block> ROCK_FLOWERS_CHROMIUM = blockTag("flowers/chromium");
+        public static final TagKey<Block> ROCK_FLOWERS_MAGNESIUM = blockTag("flowers/magnesium");
+        public static final TagKey<Block> ROCK_FLOWERS_MANGANESE = blockTag("flowers/manganese");
+        public static final TagKey<Block> ROCK_FLOWERS_MOLYBDENUM = blockTag("flowers/molybdenum");
+        public static final TagKey<Block> ROCK_FLOWERS_NEODYMIUM = blockTag("flowers/neodymium");
+        public static final TagKey<Block> ROCK_FLOWERS_PLATINUM = blockTag("flowers/platinum");
+        public static final TagKey<Block> ROCK_FLOWERS_STAINLESS_STEEL = blockTag("flowers/stainless_steel");
+        public static final TagKey<Block> ROCK_FLOWERS_THORIUM = blockTag("flowers/thorium");
+        public static final TagKey<Block> ROCK_FLOWERS_TITANIUM = blockTag("flowers/titanium");
+        public static final TagKey<Block> ROCK_FLOWERS_TUNGSTEN = blockTag("flowers/tungsten");
+        public static final TagKey<Block> ROCK_FLOWERS_UNOBTANIUM = blockTag("flowers/unobtanium");
+        public static final TagKey<Block> ROCK_FLOWERS_VANADIUM = blockTag("flowers/vanadium");
+        public static final TagKey<Block> ROCK_FLOWERS_ZIRCONIUM = blockTag("flowers/zirconium");
+        public static final TagKey<Block> ROCK_FLOWERS_HASTELLOY = blockTag("flowers/hastelloy");
         public static final TagKey<Block> FLOWERS_READABLE = blockTag("flowers/readable");
 
         // Mod Compat Ores
@@ -81,6 +97,22 @@ public class MoreBeesTags {
         public static final TagKey<Block> F_STORAGE_BLOCK_SILVER = forgeBlockTag("storage_blocks/silver");
         public static final TagKey<Block> F_STORAGE_BLOCK_CERTUS_QUARTZ = forgeBlockTag("storage_blocks/certus_quartz");
         public static final TagKey<Block> F_STORAGE_BLOCK_URANIUM = forgeBlockTag("storage_blocks/uranium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_SILICON = forgeBlockTag("storage_blocks/silicon");
+        public static final TagKey<Block> F_STORAGE_BLOCK_STEEL = forgeBlockTag("storage_blocks/steel");
+        public static final TagKey<Block> F_STORAGE_BLOCK_CHROMIUM = forgeBlockTag("storage_blocks/chromium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_MAGNESIUM = forgeBlockTag("storage_blocks/magnesium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_MANGANESE = forgeBlockTag("storage_blocks/manganese");
+        public static final TagKey<Block> F_STORAGE_BLOCK_MOLYBDENUM = forgeBlockTag("storage_blocks/molybdenum");
+        public static final TagKey<Block> F_STORAGE_BLOCK_NEODYMIUM = forgeBlockTag("storage_blocks/neodymium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_PLATINUM = forgeBlockTag("storage_blocks/platinum");
+        public static final TagKey<Block> F_STORAGE_BLOCK_STAINLESS_STEEL = forgeBlockTag("storage_blocks/stainless_steel");
+        public static final TagKey<Block> F_STORAGE_BLOCK_THORIUM = forgeBlockTag("storage_blocks/thorium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_TITANIUM = forgeBlockTag("storage_blocks/titanium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_TUNGSTEN = forgeBlockTag("storage_blocks/tungsten");
+        public static final TagKey<Block> F_STORAGE_BLOCK_UNOBTANIUM = forgeBlockTag("storage_blocks/unobtanium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_VANADIUM = forgeBlockTag("storage_blocks/vanadium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_ZIRCONIUM = forgeBlockTag("storage_blocks/zirconium");
+        public static final TagKey<Block> F_STORAGE_BLOCK_HASTELLOY = forgeBlockTag("storage_blocks/hastelloy");
     }
 
     public static class Items {

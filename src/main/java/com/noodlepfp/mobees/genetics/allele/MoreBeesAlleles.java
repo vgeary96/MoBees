@@ -54,6 +54,38 @@ public class MoreBeesAlleles {
             .registryAllele(MoreBeesFlowerType.ROCK_DIAMOND, BeeChromosomes.FLOWER_TYPE);
     public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_EMERALD = REGISTRY
             .registryAllele(MoreBeesFlowerType.ROCK_EMERALD, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_SILICON = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_SILICON, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_STEEL = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_STEEL, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_CHROMIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_CHROMIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_MAGNESIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_MAGNESIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_MANGANESE = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_MANGANESE, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_MOLYBDENUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_MOLYBDENUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_NEODYMIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_NEODYMIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_PLATINUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_PLATINUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_STAINLESS_STEEL = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_STAINLESS_STEEL, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_THORIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_THORIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_TITANIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_TITANIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_TUNGSTEN = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_TUNGSTEN, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_UNOBTANIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_UNOBTANIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_VANADIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_VANADIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_ZIRCONIUM = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_ZIRCONIUM, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_HASTELLOY = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_HASTELLOY, BeeChromosomes.FLOWER_TYPE);
     public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_READABLE = REGISTRY
             .registryAllele(MoreBeesFlowerType.READABLE, BeeChromosomes.FLOWER_TYPE);
 

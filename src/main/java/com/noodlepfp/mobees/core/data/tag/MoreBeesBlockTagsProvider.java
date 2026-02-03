@@ -66,6 +66,38 @@ public class MoreBeesBlockTagsProvider {
                 .addTag(Tags.Blocks.STORAGE_BLOCKS_DIAMOND);
         tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_EMERALD).addTag(Tags.Blocks.ORES_EMERALD)
                 .addTag(Tags.Blocks.STORAGE_BLOCKS_EMERALD);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_SILICON)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_SILICON);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_STEEL)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_STEEL);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_CHROMIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_CHROMIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_MAGNESIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_MAGNESIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_MANGANESE)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_MANGANESE);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_MOLYBDENUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_MOLYBDENUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_NEODYMIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_NEODYMIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_PLATINUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_PLATINUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_STAINLESS_STEEL)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_STAINLESS_STEEL);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_THORIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_THORIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_TITANIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_TITANIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_TUNGSTEN)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_TUNGSTEN);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_UNOBTANIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_UNOBTANIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_VANADIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_VANADIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_ZIRCONIUM)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_ZIRCONIUM);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_HASTELLOY)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_HASTELLOY);
         tags.tag(MoreBeesTags.Blocks.FLOWERS_READABLE).addTag(Tags.Blocks.BOOKSHELVES).add(Blocks.CHISELED_BOOKSHELF);
     }
 }

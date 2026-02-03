@@ -24,6 +24,23 @@ public class MoBeesModCompat {
     public static final Map<String, RegistryObject<Item>> URANIUM_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> COBALT_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> CERTUS_QUARTZ = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> STEEL_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> CHROMIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> HASTELLOY_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> MAGNESIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> MANGANESE_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> MOLYBDENUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> NEODYMIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> PLATINUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> SILICON_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> STAINLESS_STEEL_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> THORIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> TIN_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> TITANIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> TUNGSTEN_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> UNOBTANIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> VANADIUM_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> ZIRCONIUM_INGOT = new HashMap<>();
 
     static {
         ZINC_INGOT.put(create, item(create, "zinc_ingot"));
@@ -57,11 +74,30 @@ public class MoBeesModCompat {
         OSMIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_osmium"));
 
         URANIUM_INGOT.put(immersiveEngineering, item(immersiveEngineering, "ingot_uranium"));
+        STEEL_INGOT.put(immersiveEngineering, item(immersiveEngineering, "ingot_steel"));
 
         COBALT_INGOT.put(tinkers, item(tinkers, "cobalt_ingot"));
         COBALT_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_cobalt"));
 
         CERTUS_QUARTZ.put(appliedEnergistics, item(appliedEnergistics, "certus_quartz_crystal"));
+
+        // IG compat
+        CHROMIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_chromium"));
+        HASTELLOY_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_hastelloy"));
+        MAGNESIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_magnesium"));
+        MANGANESE_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_manganese"));
+        MOLYBDENUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_molybdenum"));
+        NEODYMIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_neodymium"));
+        PLATINUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_platinum"));
+        SILICON_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_silicon"));
+        STAINLESS_STEEL_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_stainless_steel"));
+        THORIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_thorium"));
+        TIN_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_tin"));
+        TITANIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_titanium"));
+        TUNGSTEN_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_tungsten"));
+        UNOBTANIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_unobtanium"));
+        VANADIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_vanadium"));
+        ZIRCONIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_zirconium"));
     }
 
     private static RegistryObject<Item> item(String modid, String name) {

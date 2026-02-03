@@ -25,6 +25,22 @@ public class MoreBeesFlowerType {
     public static final ResourceLocation ROCK_AMETHYST = MoBeesModule.mobees("flower_type_rock_amethyst");
     public static final ResourceLocation ROCK_DIAMOND = MoBeesModule.mobees("flower_type_rock_diamond");
     public static final ResourceLocation ROCK_EMERALD = MoBeesModule.mobees("flower_type_rock_emerald");
+    public static final ResourceLocation ROCK_SILICON = MoBeesModule.mobees("flower_type_rock_silicon");
+    public static final ResourceLocation ROCK_STEEL = MoBeesModule.mobees("flower_type_rock_steel");
+    public static final ResourceLocation ROCK_CHROMIUM = MoBeesModule.mobees("flower_type_rock_chromium");
+    public static final ResourceLocation ROCK_MAGNESIUM = MoBeesModule.mobees("flower_type_rock_magnesium");
+    public static final ResourceLocation ROCK_MANGANESE = MoBeesModule.mobees("flower_type_rock_manganese");
+    public static final ResourceLocation ROCK_MOLYBDENUM = MoBeesModule.mobees("flower_type_rock_molybdenum");
+    public static final ResourceLocation ROCK_NEODYMIUM = MoBeesModule.mobees("flower_type_rock_neodymium");
+    public static final ResourceLocation ROCK_PLATINUM = MoBeesModule.mobees("flower_type_rock_platinum");
+    public static final ResourceLocation ROCK_STAINLESS_STEEL = MoBeesModule.mobees("flower_type_rock_stainless_steel");
+    public static final ResourceLocation ROCK_THORIUM = MoBeesModule.mobees("flower_type_rock_thorium");
+    public static final ResourceLocation ROCK_TITANIUM = MoBeesModule.mobees("flower_type_rock_titanium");
+    public static final ResourceLocation ROCK_TUNGSTEN = MoBeesModule.mobees("flower_type_rock_tungsten");
+    public static final ResourceLocation ROCK_UNOBTANIUM = MoBeesModule.mobees("flower_type_rock_unobtanium");
+    public static final ResourceLocation ROCK_VANADIUM = MoBeesModule.mobees("flower_type_rock_vanadium");
+    public static final ResourceLocation ROCK_ZIRCONIUM = MoBeesModule.mobees("flower_type_rock_zirconium");
+    public static final ResourceLocation ROCK_HASTELLOY = MoBeesModule.mobees("flower_type_rock_hastelloy");
     public static final ResourceLocation READABLE = MoBeesModule.mobees("flower_type_readable");
 
 }
