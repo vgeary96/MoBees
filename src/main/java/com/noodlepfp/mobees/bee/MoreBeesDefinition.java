@@ -316,10 +316,10 @@ public class MoreBeesDefinition {
                                                                 MoreBeesAlleles.FLOWER_TYPE_OSMIUM);
                                         })
                                         .addMutations(mutations -> {
-                                                mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.ALPINE, 6);
-                                                if (MoBeesEnumModCompat.LEAD.isItemLoadedByAnyMod()) {
-                                                        mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.LEAD, 6);
-                                                }
+                                                // mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.ALPINE, 6);
+                                                // if (MoBeesEnumModCompat.LEAD.isItemLoadedByAnyMod()) {
+                                                // mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.LEAD, 6);
+                                                // }
                                                 if (MoBeesEnumModCompat.SILVER.isItemLoadedByAnyMod()) {
                                                         mutations.add(MoreBeesSpecies.TIN, MoreBeesSpecies.SILVER, 6);
                                                         if (MoBeesEnumModCompat.LEAD.isItemLoadedByAnyMod()) {
@@ -951,26 +951,6 @@ public class MoreBeesDefinition {
                                 })
                                 .setAuthority("noodlepfp");
 
-                // UNSTABLE LINE
-                apiculture
-                                .registerSpecies(MoreBeesSpecies.URANIUM, MoreBeesTaxa.GENUS_UNUSUAL,
-                                                MoreBeesTaxa.SPECIES_URANIUM, true, TextColor.fromRgb(0x404b2c))
-                                .setBody(TextColor.fromRgb(0x2a321d))
-                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
-                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.URANIUM),
-                                                0.05f)
-                                .addSpecialty(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.URANIUM),
-                                                0.025f)
-                                .setGenome(genome -> {
-                                        genome.set(BeeChromosomes.FLOWER_TYPE, MoreBeesAlleles.FLOWER_TYPE_URANIUM);
-                                        genome.set(BeeChromosomes.SPEED, ForestryAlleles.SPEED_SLOWEST);
-                                })
-                                .addMutations(mutations -> {
-                                        mutations.add(MoreBeesSpecies.LEAD, MoreBeesSpecies.EPHEMERAL, 6);
-                                })
-                                .setGlint(true)
-                                .setAuthority("noodlepfp");
-
                 // ALPINE LINE
                 apiculture
                                 .registerSpecies(MoreBeesSpecies.ALPINE, MoreBeesTaxa.GENUS_ALPINE,
@@ -1508,29 +1488,6 @@ public class MoreBeesDefinition {
                                         .setAuthority("noodlepfp");
                 }
 
-                if (MoBeesEnumModCompat.THORIUM.isItemLoadedByAnyMod()) {
-                        apiculture
-                                        .registerSpecies(MoreBeesSpecies.THORIUM, MoreBeesTaxa.GENUS_METALLIC,
-                                                        MoreBeesTaxa.SPECIES_THORIUM, true,
-                                                        TextColor.fromRgb(0x45484B))
-                                        .setBody(TextColor.fromRgb(0x9F9F9F))
-                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
-                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
-                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
-                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.05f)
-                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
-                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.025f)
-                                        .setGenome(genome -> {
-                                                genome.set(BeeChromosomes.FLOWER_TYPE,
-                                                                MoreBeesAlleles.FLOWER_TYPE_THORIUM);
-                                        })
-                                        .setGlint(true)
-                                        .addMutations(mutations -> {
-                                                mutations.add(MoreBeesSpecies.URANIUM, MoreBeesSpecies.FORLORN, 4);
-                                        })
-                                        .setAuthority("noodlepfp");
-                }
-
                 if (MoBeesEnumModCompat.NEODYMIUM.isItemLoadedByAnyMod()) {
                         apiculture
                                         .registerSpecies(MoreBeesSpecies.NEODYMIUM, MoreBeesTaxa.GENUS_METALLIC,
@@ -1596,6 +1553,55 @@ public class MoreBeesDefinition {
                                         .setGlint(true)
                                         .addMutations(mutations -> {
                                                 mutations.add(MoreBeesSpecies.MOLYBDENUM, MoreBeesSpecies.CHROMIUM, 2);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
+                // UNSTABLE LINE
+                if (MoBeesEnumModCompat.URANIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.URANIUM, MoreBeesTaxa.GENUS_UNUSUAL,
+                                                        MoreBeesTaxa.SPECIES_URANIUM, true, TextColor.fromRgb(0x404b2c))
+                                        .setBody(TextColor.fromRgb(0x2a321d))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.URANIUM),
+                                                        0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.URANIUM),
+                                                        0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_URANIUM);
+                                                genome.set(BeeChromosomes.SPEED, ForestryAlleles.SPEED_SLOWEST);
+                                        })
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.LEAD, MoreBeesSpecies.EPHEMERAL, 6);
+                                        })
+                                        .setGlint(true)
+                                        .setAuthority("noodlepfp");
+                }
+
+                if (MoBeesEnumModCompat.THORIUM.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.THORIUM, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_THORIUM, true,
+                                                        TextColor.fromRgb(0x45484B))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.THORIUM), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_THORIUM);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.URANIUM, MoreBeesSpecies.FORLORN, 4);
                                         })
                                         .setAuthority("noodlepfp");
                 }
