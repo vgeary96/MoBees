@@ -45,6 +45,8 @@ public class MoreBeesSpecies {
     public static final ResourceLocation LAPIS = mobees("bee_lapis");
     public static final ResourceLocation APATITE = mobees("bee_apatite");
     public static final ResourceLocation REDSTONE = mobees("bee_redstone");
+    public static final ResourceLocation SULFUR = mobees("bee_sulfur");
+    public static final ResourceLocation SULFURIZED_DIESEL = mobees("bee_sulfurized_diesel");
     public static final ResourceLocation BUDDING = mobees("bee_budding");
     public static final ResourceLocation AMETHYST = mobees("bee_amethyst");
     public static final ResourceLocation CRYSTALLINE = mobees("bee_crystalline");

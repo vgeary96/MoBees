@@ -44,6 +44,8 @@ public class MoreBeesTaxa {
     public static final String SPECIES_LAPIS = "Lapis";
     public static final String SPECIES_APATITE = "Apatine";
     public static final String SPECIES_REDSTONE = "Redstone";
+    public static final String SPECIES_SULFUR = "Sulfur";
+    public static final String SPECIES_SULFURIZED_DIESEL = "Sulfurized Diesel";
     public static final String SPECIES_BUDDING = "Budding";
     public static final String SPECIES_AMETHYST = "Amethyst";
     public static final String SPECIES_CRYSTALLINE = "Crystalline";

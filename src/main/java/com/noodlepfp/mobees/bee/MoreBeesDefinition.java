@@ -452,6 +452,39 @@ public class MoreBeesDefinition {
                                 .setAuthority("noodlepfp");
 
                 apiculture
+                                .registerSpecies(MoreBeesSpecies.SULFUR, MoreBeesTaxa.GENUS_REDSTONE,
+                                                MoreBeesTaxa.SPECIES_SULFUR,
+                                                true, TextColor.fromRgb(0xf4e14c))
+                                .setBody(TextColor.fromRgb(0x7a6f1c))
+                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.SULFUR),
+                                                0.04f)
+                                .addSpecialty(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.SULFUR),
+                                                0.02f)
+                                .setTemperature(TemperatureType.WARM)
+                                .addMutations(mutations -> {
+                                        mutations.add(MoreBeesSpecies.REDSTONE, MoreBeesSpecies.COAL, 6);
+                                })
+                                .setAuthority("noodlepfp");
+
+                apiculture
+                                .registerSpecies(MoreBeesSpecies.SULFURIZED_DIESEL, MoreBeesTaxa.GENUS_REDSTONE,
+                                                MoreBeesTaxa.SPECIES_SULFURIZED_DIESEL,
+                                                true, TextColor.fromRgb(0x275928))
+                                .setBody(TextColor.fromRgb(0x132c14))
+                                .setGlint(true)
+                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.OILY), 0.2f)
+                                .addProduct(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.SULFURIZED_DIESEL),
+                                                0.04f)
+                                .addSpecialty(MoreBeesApicultureItems.BEE_COMBS.stack(MoreBeesEnumHoneyComb.SULFURIZED_DIESEL),
+                                                0.02f)
+                                .setTemperature(TemperatureType.NORMAL)
+                                .addMutations(mutations -> {
+                                        mutations.add(MoreBeesSpecies.OILY, MoreBeesSpecies.SULFUR, 4);
+                                })
+                                .setAuthority("noodlepfp");
+
+                apiculture
                                 .registerSpecies(MoreBeesSpecies.BUDDING, MoreBeesTaxa.GENUS_BUDDING,
                                                 MoreBeesTaxa.SPECIES_BUDDING,
                                                 false, TextColor.fromRgb(0x9F9F9F))
