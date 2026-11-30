@@ -52,33 +52,90 @@ public class MoreBeesPlugin implements IForestryPlugin {
                 .addDrop(0.80, MoreBeesSpecies.ALPINE, frozenComb, 0.5F);
 
         // flower tags
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STONE, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STONE, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COAL, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COAL, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COPPER, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COPPER, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TIN, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TIN, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_LEAD, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_LEAD, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_NICKEL, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_NICKEL, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ZINC, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ZINC, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_OSMIUM, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_OSMIUM, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COBALT, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COBALT, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_SILVER, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_SILVER, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ALUMINUM, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ALUMINUM, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_YELLORIUM, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_YELLORIUM, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_CERTUS_QUARTZ, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_CERTUS_QUARTZ, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_IRON, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_IRON, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_GOLD, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_GOLD, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_LAPIS, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_LAPIS, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_REDSTONE, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_REDSTONE, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_AMETHYST, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_AMETHYST, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_DIAMOND, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_DIAMOND, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_EMERALD, new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_EMERALD, true));
-        apiculture.registerFlowerType(MoreBeesFlowerType.READABLE, new FlowerType(MoreBeesTags.Blocks.FLOWERS_READABLE, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STONE,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STONE, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COAL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COAL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COPPER,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COPPER, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TIN,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TIN, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_LEAD,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_LEAD, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_NICKEL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_NICKEL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ZINC,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ZINC, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_OSMIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_OSMIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_COBALT,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_COBALT, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_SILVER,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_SILVER, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ALUMINUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ALUMINUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_URANIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_URANIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_CERTUS_QUARTZ,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_CERTUS_QUARTZ, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_IRON,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_IRON, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_GOLD,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_GOLD, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_LAPIS,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_LAPIS, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_REDSTONE,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_REDSTONE, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_AMETHYST,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_AMETHYST, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_DIAMOND,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_DIAMOND, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_EMERALD,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_EMERALD, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_SILICON,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_SILICON, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STEEL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STEEL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_CHROMIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_CHROMIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MAGNESIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MAGNESIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MANGANESE,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MANGANESE, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_MOLYBDENUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_MOLYBDENUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_NEODYMIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_NEODYMIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_PLATINUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_PLATINUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_STAINLESS_STEEL,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_STAINLESS_STEEL, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_THORIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_THORIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TITANIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TITANIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_TUNGSTEN,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_TUNGSTEN, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_UNOBTANIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_UNOBTANIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_VANADIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_VANADIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_ZIRCONIUM,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ZIRCONIUM, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_HASTELLOY,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_HASTELLOY, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_KOVAR,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_KOVAR, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.READABLE,
+                new FlowerType(MoreBeesTags.Blocks.FLOWERS_READABLE, true));
 
         // effect tags
-        apiculture.registerBeeEffect(MoreBeesEffect.CAVE_SIGHT, new PotionBeeEffect(false, MobEffects.NIGHT_VISION, 240));
+        apiculture.registerBeeEffect(MoreBeesEffect.CAVE_SIGHT,
+                new PotionBeeEffect(false, MobEffects.NIGHT_VISION, 240));
         apiculture.registerBeeEffect(MoreBeesEffect.DARK, new PotionBeeEffect(false, MobEffects.DARKNESS, 240));
         apiculture.registerBeeEffect(MoreBeesEffect.WITHERED, new PotionBeeEffect(false, MobEffects.WITHER, 100));
-        apiculture.registerBeeEffect(MoreBeesEffect.VANISHING, new PotionBeeEffect(false, MobEffects.INVISIBILITY, 180));
+        apiculture.registerBeeEffect(MoreBeesEffect.VANISHING,
+                new PotionBeeEffect(false, MobEffects.INVISIBILITY, 180));
         apiculture.registerBeeEffect(MoreBeesEffect.MELODIC_CHIME, new MelodicChimeEffect());
         apiculture.registerBeeEffect(MoreBeesEffect.WITCHING, new WitchingEffect());
         apiculture.registerBeeEffect(MoreBeesEffect.CURSED, new CursedEffect());

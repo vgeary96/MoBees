@@ -24,7 +24,7 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     OSMIUM(new Color(0x9F9F9F), new Color(0x9BC2EF)),
     ALUMINUM(new Color(0x9F9F9F), new Color(0xC8FFF5)),
     CERTUS(new Color(0x9F9F9F), new Color(0xEAD8FC)),
-    YELLORIUM(new Color(0x9F9F9F), new Color(0xFFEA00)),
+    URANIUM(new Color(0x9F9F9F), new Color(0x404b2c)),
 
     // BACK TO REGULAR
     IRON(new Color(0x9F9F9F), new Color(0xD5D5D5)),
@@ -33,6 +33,8 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     LAPIS(new Color(0x9F9F9F), new Color(0x4A3DF1)),
     APATITE(new Color(0x9F9F9F), new Color(0x5978EE)),
     REDSTONE(new Color(0x9F9F9F), new Color(0xF33838)),
+    SULFUR(new Color(0xf4e14c), new Color(0x7a6f1c)),
+    SULFURIZED_DIESEL(new Color(0x275928), new Color(0x132c14)),
     AMETHYST(new Color(0x9F9F9F), new Color(0xB373EC)),
     DIAMOND(new Color(0x9F9F9F), new Color(0x78D8EE)),
     EMERALD(new Color(0x9F9F9F), new Color(0x77FF79)),
@@ -44,7 +46,28 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     SOULFUL(new Color(0xE394AE), new Color(0x92DEE5)),
     ARCANE(new Color(0x92DEE5), new Color(0xC494E1)),
     DECAYED(new Color(0xD2D2D2), new Color(0xAD8484)),
-    PAPER(new Color(0x8A7070), new Color(0x9373B0));
+    PAPER(new Color(0x8A7070), new Color(0x9373B0)),
+    OILY(new Color(0x191919), new Color(0x3D3D3D)),
+
+    // IG Compat Combs
+    SILICON(new Color(0x9F9F9F), new Color(0xD8DBE2)),
+    STEEL(new Color(0x9F9F9F), new Color(0x738595)),
+    CHROMIUM(new Color(0x9F9F9F), new Color(0xD7B4F3)),
+    MAGNESIUM(new Color(0x9F9F9F), new Color(0xC1C2C3)),
+    MANGANESE(new Color(0x9F9F9F), new Color(0xAAA9AD)),
+    MOLYBDENUM(new Color(0x9F9F9F), new Color(0xA1A8B2)),
+    NEODYMIUM(new Color(0x9F9F9F), new Color(0xAB9CA3)),
+    PLATINUM(new Color(0x9F9F9F), new Color(0xE7E7F7)),
+    STAINLESS_STEEL(new Color(0x9F9F9F), new Color(0xCCCED1)),
+    THORIUM(new Color(0x9F9F9F), new Color(0x45484B)),
+    TITANIUM(new Color(0x9F9F9F), new Color(0x878681)),
+    TUNGSTEN(new Color(0x9F9F9F), new Color(0x767980)),
+    UNOBTANIUM(new Color(0x9F9F9F), new Color(0x444D6A)),
+    VANADIUM(new Color(0x9F9F9F), new Color(0x8E1E1D)),
+    ZIRCONIUM(new Color(0x9F9F9F), new Color(0xEAEDED)),
+    HASTELLOY(new Color(0x9F9F9F), new Color(0xB6AFA9)),
+    KOVAR(new Color(0x9F9F9F), new Color(0x98afc7));
+
     public static final MoreBeesEnumHoneyComb[] VALUES = values();
 
     public final String name;

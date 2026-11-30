@@ -25,10 +25,29 @@ public class MoreBeesSpecies {
     public static final ResourceLocation ALUMINUM = mobees("bee_aluminum");
     public static final ResourceLocation CERTUS = mobees("bee_certus");
     public static final ResourceLocation COBALT = mobees("bee_cobalt");
+    public static final ResourceLocation STEEL = mobees("bee_steel");
+    public static final ResourceLocation CHROMIUM = mobees("bee_chromium");
+    public static final ResourceLocation HASTELLOY = mobees("bee_hastelloy");
+    public static final ResourceLocation KOVAR = mobees("bee_kovar");
+    public static final ResourceLocation MAGNESIUM = mobees("bee_magnesium");
+    public static final ResourceLocation MANGANESE = mobees("bee_manganese");
+    public static final ResourceLocation MOLYBDENUM = mobees("bee_molybdenum");
+    public static final ResourceLocation NEODYMIUM = mobees("bee_neodymium");
+    public static final ResourceLocation PLATINUM = mobees("bee_platinum");
+    public static final ResourceLocation SILICON = mobees("bee_silicon");
+    public static final ResourceLocation STAINLESS_STEEL = mobees("bee_stainless_steel");
+    public static final ResourceLocation THORIUM = mobees("bee_thorium");
+    public static final ResourceLocation TITANIUM = mobees("bee_titanium");
+    public static final ResourceLocation TUNGSTEN = mobees("bee_tungsten");
+    public static final ResourceLocation UNOBTANIUM = mobees("bee_unobtanium");
+    public static final ResourceLocation VANADIUM = mobees("bee_vanadium");
+    public static final ResourceLocation ZIRCONIUM = mobees("bee_zirconium");
     public static final ResourceLocation GOLD = mobees("bee_gold");
     public static final ResourceLocation LAPIS = mobees("bee_lapis");
     public static final ResourceLocation APATITE = mobees("bee_apatite");
     public static final ResourceLocation REDSTONE = mobees("bee_redstone");
+    public static final ResourceLocation SULFUR = mobees("bee_sulfur");
+    public static final ResourceLocation SULFURIZED_DIESEL = mobees("bee_sulfurized_diesel");
     public static final ResourceLocation BUDDING = mobees("bee_budding");
     public static final ResourceLocation AMETHYST = mobees("bee_amethyst");
     public static final ResourceLocation CRYSTALLINE = mobees("bee_crystalline");
@@ -44,11 +63,12 @@ public class MoreBeesSpecies {
     public static final ResourceLocation BONY = mobees("bee_bony");
     public static final ResourceLocation CREEPY = mobees("bee_creepy");
     public static final ResourceLocation SLIMY = mobees("bee_slimy");
+    public static final ResourceLocation OILY = mobees("bee_oily");
     public static final ResourceLocation PHANTOM = mobees("bee_phantom");
     public static final ResourceLocation WITHERED = mobees("bee_withered");
 
     // NUCLEAR LINE
-    public static final ResourceLocation YELLORIUM = mobees("bee_yellorium");
+    public static final ResourceLocation URANIUM = mobees("bee_uranium");
 
     // EXTRA NETHER LINE
     public static final ResourceLocation CRIMSON = mobees("bee_crimson");

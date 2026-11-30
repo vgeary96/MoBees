@@ -17,7 +17,7 @@ public enum MoreBeesEnumBeeProduce implements IItemSubtype {
     OSMIUM_BIT,
     ALUMINUM_BIT,
     SILVER_BIT,
-    YELLORIUM_BIT,
+    URANIUM_BIT,
     CERTUS_BIT,
     IRON_BIT,
     GOLD_BIT,

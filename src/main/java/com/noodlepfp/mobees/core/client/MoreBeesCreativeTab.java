@@ -52,6 +52,7 @@ public class MoreBeesCreativeTab {
         MoreBeesApicultureBlocks.ALVEARY.getItems().forEach(items::accept);
 
         // Frames
+        items.accept(MoreBeesApicultureItems.FRAME_WITHERING);
         items.accept(MoreBeesApicultureItems.FRAME_PRESERVATION);
         items.accept(MoreBeesApicultureItems.FRAME_DESTRUCTION);
         items.accept(MoreBeesApicultureItems.FRAME_MUTATION);
@@ -62,18 +63,21 @@ public class MoreBeesCreativeTab {
         MoreBeesItems.CRAFTING_MATERIALS.getItems().forEach(items::accept);
 
         for (MoreBeesItemBeeProduce produce : MoreBeesItems.BEE_PRODUCE_MATERIALS.getItems()) {
-            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class, produce.getType().name().toUpperCase().replace("_BIT", ""));
+            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class,
+                    produce.getType().name().toUpperCase().replace("_BIT", ""));
             registerModCompatItem(items, new ItemStack(produce), modCompat, false);
         }
 
         // Misc items
         LOGGER.info("Mo' Bees - Checking for Mod Compatible Resources...");
         for (MoreBeesItemHoneyComb comb : MoreBeesApicultureItems.BEE_COMBS.getItems()) {
-            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class, comb.getType().name.toUpperCase());
+            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class,
+                    comb.getType().name.toUpperCase());
             registerModCompatItem(items, new ItemStack(comb), modCompat, true);
         }
 
-        // mod compat checks are redundant here since theyre already made when bees are defined
+        // mod compat checks are redundant here since theyre already made when bees are
+        // defined
         for (ILifeStage stage : SpeciesUtil.BEE_TYPE.get().getLifeStages()) {
             for (IBeeSpecies species : SpeciesUtil.getAllBeeSpecies()) {
                 if (species.id().toString().contains("mobees")) {
@@ -83,17 +87,20 @@ public class MoreBeesCreativeTab {
         }
 
         for (MoreBeesBlockHoneyComb blockHoneyComb : MoreBeesApicultureBlocks.BEE_COMB.getBlocks()) {
-            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class, blockHoneyComb.getMoreBeesType().name.toUpperCase());
+            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class,
+                    blockHoneyComb.getMoreBeesType().name.toUpperCase());
             registerModCompatItem(items, new ItemStack(blockHoneyComb), modCompat, false);
         }
 
         for (FeatureItem<ItemCrated> crate : MoreBeesCrateItems.getCrates()) {
-            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class, crate.getName().toUpperCase().replace("CRATED_BEE_COMB_", ""));
+            MoBeesEnumModCompat modCompat = EnumUtils.getEnum(MoBeesEnumModCompat.class,
+                    crate.getName().toUpperCase().replace("CRATED_BEE_COMB_", ""));
             registerModCompatItem(items, new ItemStack(crate), modCompat, false);
         }
     }
 
-    private static void registerModCompatItem(CreativeModeTab.Output items, ItemStack item, MoBeesEnumModCompat compatEnum, boolean doLog) {
+    private static void registerModCompatItem(CreativeModeTab.Output items, ItemStack item,
+            MoBeesEnumModCompat compatEnum, boolean doLog) {
         if (compatEnum == null) {
             items.accept(item);
             return;
