@@ -23,6 +23,7 @@ public enum MoBeesEnumModCompat {
     STEEL("ingots/steel", MoBeesModCompat.STEEL_INGOT),
     CHROMIUM("ingots/chromium", MoBeesModCompat.CHROMIUM_INGOT),
     HASTELLOY("ingots/hastelloy", MoBeesModCompat.HASTELLOY_INGOT),
+    KOVAR("ingots/kovar", MoBeesModCompat.KOVAR_INGOT),
     MAGNESIUM("ingots/magnesium", MoBeesModCompat.MAGNESIUM_INGOT),
     MANGANESE("ingots/manganese", MoBeesModCompat.MANGANESE_INGOT),
     MOLYBDENUM("ingots/molybdenum", MoBeesModCompat.MOLYBDENUM_INGOT),

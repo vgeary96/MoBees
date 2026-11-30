@@ -27,6 +27,7 @@ public class MoBeesModCompat {
     public static final Map<String, RegistryObject<Item>> STEEL_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> CHROMIUM_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> HASTELLOY_INGOT = new HashMap<>();
+    public static final Map<String, RegistryObject<Item>> KOVAR_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> MAGNESIUM_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> MANGANESE_INGOT = new HashMap<>();
     public static final Map<String, RegistryObject<Item>> MOLYBDENUM_INGOT = new HashMap<>();
@@ -84,6 +85,7 @@ public class MoBeesModCompat {
         // IG compat
         CHROMIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_chromium"));
         HASTELLOY_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_hastelloy"));
+        KOVAR_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_kovar"));
         MAGNESIUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_magnesium"));
         MANGANESE_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_manganese"));
         MOLYBDENUM_INGOT.put(immersiveGeology, item(immersiveGeology, "ingot_molybdenum"));

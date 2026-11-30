@@ -65,7 +65,8 @@ public enum MoreBeesEnumHoneyComb implements StringRepresentable, IItemSubtype, 
     UNOBTANIUM(new Color(0x9F9F9F), new Color(0x444D6A)),
     VANADIUM(new Color(0x9F9F9F), new Color(0x8E1E1D)),
     ZIRCONIUM(new Color(0x9F9F9F), new Color(0xEAEDED)),
-    HASTELLOY(new Color(0x9F9F9F), new Color(0xB6AFA9));
+    HASTELLOY(new Color(0x9F9F9F), new Color(0xB6AFA9)),
+    KOVAR(new Color(0x9F9F9F), new Color(0x98afc7));
 
     public static final MoreBeesEnumHoneyComb[] VALUES = values();
 

@@ -28,6 +28,7 @@ public class MoreBeesTaxa {
     public static final String SPECIES_STEEL = "Steel";
     public static final String SPECIES_CHROMIUM = "Chromium";
     public static final String SPECIES_HASTELLOY = "Hastelloy";
+    public static final String SPECIES_KOVAR = "Kovar";
     public static final String SPECIES_MAGNESIUM = "Magnesium";
     public static final String SPECIES_MANGANESE = "Manganese";
     public static final String SPECIES_MOLYBDENUM = "Molybdenum";

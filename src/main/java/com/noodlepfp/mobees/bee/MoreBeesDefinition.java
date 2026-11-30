@@ -1590,6 +1590,29 @@ public class MoreBeesDefinition {
                                         .setAuthority("noodlepfp");
                 }
 
+                if (MoBeesEnumModCompat.KOVAR.isItemLoadedByAnyMod()) {
+                        apiculture
+                                        .registerSpecies(MoreBeesSpecies.KOVAR, MoreBeesTaxa.GENUS_METALLIC,
+                                                        MoreBeesTaxa.SPECIES_KOVAR, true,
+                                                        TextColor.fromRgb(0x98afc7))
+                                        .setBody(TextColor.fromRgb(0x9F9F9F))
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.ROCKY), 0.2f)
+                                        .addProduct(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.KOVAR), 0.05f)
+                                        .addSpecialty(MoreBeesApicultureItems.BEE_COMBS
+                                                        .stack(MoreBeesEnumHoneyComb.KOVAR), 0.025f)
+                                        .setGenome(genome -> {
+                                                genome.set(BeeChromosomes.FLOWER_TYPE,
+                                                                MoreBeesAlleles.FLOWER_TYPE_KOVAR);
+                                        })
+                                        .setGlint(true)
+                                        .addMutations(mutations -> {
+                                                mutations.add(MoreBeesSpecies.COBALT, MoreBeesSpecies.NICKEL, 6);
+                                        })
+                                        .setAuthority("noodlepfp");
+                }
+
                 // UNSTABLE LINE
                 if (MoBeesEnumModCompat.URANIUM.isItemLoadedByAnyMod()) {
                         apiculture

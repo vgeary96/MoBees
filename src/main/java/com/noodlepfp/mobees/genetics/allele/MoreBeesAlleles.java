@@ -86,6 +86,8 @@ public class MoreBeesAlleles {
             .registryAllele(MoreBeesFlowerType.ROCK_ZIRCONIUM, BeeChromosomes.FLOWER_TYPE);
     public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_HASTELLOY = REGISTRY
             .registryAllele(MoreBeesFlowerType.ROCK_HASTELLOY, BeeChromosomes.FLOWER_TYPE);
+    public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_KOVAR = REGISTRY
+            .registryAllele(MoreBeesFlowerType.ROCK_KOVAR, BeeChromosomes.FLOWER_TYPE);
     public static final IRegistryAllele<IFlowerType> FLOWER_TYPE_READABLE = REGISTRY
             .registryAllele(MoreBeesFlowerType.READABLE, BeeChromosomes.FLOWER_TYPE);
 

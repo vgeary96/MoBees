@@ -72,6 +72,7 @@ public class MoreBeesTags {
         public static final TagKey<Block> ROCK_FLOWERS_VANADIUM = blockTag("flowers/vanadium");
         public static final TagKey<Block> ROCK_FLOWERS_ZIRCONIUM = blockTag("flowers/zirconium");
         public static final TagKey<Block> ROCK_FLOWERS_HASTELLOY = blockTag("flowers/hastelloy");
+        public static final TagKey<Block> ROCK_FLOWERS_KOVAR = blockTag("flowers/kovar");
         public static final TagKey<Block> FLOWERS_READABLE = blockTag("flowers/readable");
 
         // Mod Compat Ores
@@ -113,6 +114,7 @@ public class MoreBeesTags {
         public static final TagKey<Block> F_STORAGE_BLOCK_VANADIUM = forgeBlockTag("storage_blocks/vanadium");
         public static final TagKey<Block> F_STORAGE_BLOCK_ZIRCONIUM = forgeBlockTag("storage_blocks/zirconium");
         public static final TagKey<Block> F_STORAGE_BLOCK_HASTELLOY = forgeBlockTag("storage_blocks/hastelloy");
+        public static final TagKey<Block> F_STORAGE_BLOCK_KOVAR = forgeBlockTag("storage_blocks/kovar");
     }
 
     public static class Items {

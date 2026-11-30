@@ -124,6 +124,8 @@ public class MoreBeesPlugin implements IForestryPlugin {
                 new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_ZIRCONIUM, true));
         apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_HASTELLOY,
                 new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_HASTELLOY, true));
+        apiculture.registerFlowerType(MoreBeesFlowerType.ROCK_KOVAR,
+                new FlowerType(MoreBeesTags.Blocks.ROCK_FLOWERS_KOVAR, true));
         apiculture.registerFlowerType(MoreBeesFlowerType.READABLE,
                 new FlowerType(MoreBeesTags.Blocks.FLOWERS_READABLE, true));
 

@@ -28,6 +28,7 @@ public class MoreBeesSpecies {
     public static final ResourceLocation STEEL = mobees("bee_steel");
     public static final ResourceLocation CHROMIUM = mobees("bee_chromium");
     public static final ResourceLocation HASTELLOY = mobees("bee_hastelloy");
+    public static final ResourceLocation KOVAR = mobees("bee_kovar");
     public static final ResourceLocation MAGNESIUM = mobees("bee_magnesium");
     public static final ResourceLocation MANGANESE = mobees("bee_manganese");
     public static final ResourceLocation MOLYBDENUM = mobees("bee_molybdenum");

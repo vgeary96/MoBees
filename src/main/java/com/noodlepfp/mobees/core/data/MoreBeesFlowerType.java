@@ -41,6 +41,7 @@ public class MoreBeesFlowerType {
     public static final ResourceLocation ROCK_VANADIUM = MoBeesModule.mobees("flower_type_rock_vanadium");
     public static final ResourceLocation ROCK_ZIRCONIUM = MoBeesModule.mobees("flower_type_rock_zirconium");
     public static final ResourceLocation ROCK_HASTELLOY = MoBeesModule.mobees("flower_type_rock_hastelloy");
+    public static final ResourceLocation ROCK_KOVAR = MoBeesModule.mobees("flower_type_rock_kovar");
     public static final ResourceLocation READABLE = MoBeesModule.mobees("flower_type_readable");
 
 }

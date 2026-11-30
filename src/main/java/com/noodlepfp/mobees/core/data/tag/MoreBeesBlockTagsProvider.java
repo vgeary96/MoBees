@@ -98,6 +98,8 @@ public class MoreBeesBlockTagsProvider {
                 .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_ZIRCONIUM);
         tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_HASTELLOY)
                 .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_HASTELLOY);
+        tags.tag(MoreBeesTags.Blocks.ROCK_FLOWERS_KOVAR)
+                .addOptionalTag(MoreBeesTags.Blocks.F_STORAGE_BLOCK_KOVAR);
         tags.tag(MoreBeesTags.Blocks.FLOWERS_READABLE).addTag(Tags.Blocks.BOOKSHELVES).add(Blocks.CHISELED_BOOKSHELF);
     }
 }
